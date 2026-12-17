@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Risk Management on Coriva</title>
+    <link>https://coriva.eu.org/tags/risk-management/</link>
+    <description>Recent content in Risk Management on Coriva</description>
+    <generator>Hugo</generator>
+    <language>zh</language>
+    <lastBuildDate>Thu, 17 Dec 2026 09:30:00 +0800</lastBuildDate>
+    <atom:link href="https://coriva.eu.org/tags/risk-management/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>回撤回本与夏普比率计算器：在线计算夏普、索提诺与最大回撤</title>
+      <link>https://coriva.eu.org/drawdown-sharpe-calculator/</link>
+      <pubDate>Thu, 17 Dec 2026 09:30:00 +0800</pubDate>
+      <guid>https://coriva.eu.org/drawdown-sharpe-calculator/</guid>
+      <description>免费在线回撤回本与夏普比率计算器：测算任意跌幅需要上涨多少才能回本、需要多少年恢复，也支持直接粘贴日/周/月收益率序列，一键计算夏普比率、索提诺比率、卡尔玛比率与最大回撤并绘制净值与水下回撤图。</description>
+    </item>
+    <item>
+      <title>凯利公式计算器：在线计算最优仓位、半凯利与复利增长曲线</title>
+      <link>https://coriva.eu.org/kelly-criterion-calculator/</link>
+      <pubDate>Thu, 17 Dec 2026 09:20:00 +0800</pubDate>
+      <guid>https://coriva.eu.org/kelly-criterion-calculator/</guid>
+      <description>免费在线凯利公式与仓位计算器：支持胜率盈亏比模式和连续收益率模式，即时计算全凯利与分数凯利仓位比例、单笔投入金额、长期复利增长率曲线，并可做蒙特卡洛资金路径模拟。</description>
+    </item>
+    <item>
+      <title>凯利公式与仓位管理：从数学公式到量化实战</title>
+      <link>https://coriva.eu.org/kelly-criterion-position-sizing/</link>
+      <pubDate>Wed, 15 Apr 2026 18:06:00 +0800</pubDate>
+      <guid>https://coriva.eu.org/kelly-criterion-position-sizing/</guid>
+      <description>凯利公式的数学推导、连续版本与夏普比率的关系、分数凯利实操、多资产扩展，附 Python 仓位模拟代码。</description>
+    </item>
+  </channel>
+</rss>
