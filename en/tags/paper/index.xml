@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Paper on Coriva</title>
+    <link>https://coriva.eu.org/en/tags/paper/</link>
+    <description>Recent content in Paper on Coriva</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 26 Dec 2026 09:08:19 +0800</lastBuildDate>
+    <atom:link href="https://coriva.eu.org/en/tags/paper/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Consensus Trap Paper Review: When Trading Algorithms Share the Same Foundation Model</title>
+      <link>https://coriva.eu.org/en/consensus-trap-paper-review/</link>
+      <pubDate>Sat, 26 Dec 2026 09:08:19 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/consensus-trap-paper-review/</guid>
+      <description>Paper review of The Consensus Trap (arXiv:2612.05866): a triple-difference study of 20 crypto assets around GPT-4&amp;#39;s launch reports narrower spreads during news shocks alongside a 48.30% jump in intraday flash-crash tail risk, with an important caveat on the March 2023 identification window.</description>
+    </item>
+    <item>
+      <title>FinCAD Paper Review: Suppressing Parametric Look-Ahead Bias in LLM Backtests at Decoding Time</title>
+      <link>https://coriva.eu.org/en/fincad-paper-review/</link>
+      <pubDate>Fri, 25 Dec 2026 16:23:14 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/fincad-paper-review/</guid>
+      <description>Paper review of FinCAD (arXiv:2605.24564): an adaptive Context-Aware Decoding method that removes memorized historical stock outcomes without retraining, cutting inflated in-sample returns by up to 67.1% while raising IS/OOS leaderboard Spearman correlation from 0.779 to 0.846.</description>
+    </item>
+    <item>
+      <title>FactorMiner Paper Review</title>
+      <link>https://coriva.eu.org/en/factorminer-paper-review/</link>
+      <pubDate>Mon, 15 Jun 2026 11:06:39 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/factorminer-paper-review/</guid>
+      <description>Paper review of FactorMiner: a self-evolving agent that uses a skill plus experience memory to mine formulaic alpha factors. Top-40 IC of 8.25% on CSI500, ICIR 0.77, beating AlphaAgent and GPLearn.</description>
+    </item>
+    <item>
+      <title>QuantaAlpha: Evolving Alpha Mining as Trajectories</title>
+      <link>https://coriva.eu.org/en/quantaalpha-paper-review/</link>
+      <pubDate>Wed, 20 May 2026 12:48:20 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/quantaalpha-paper-review/</guid>
+      <description>QuantaAlpha paper review: treat each end-to-end LLM alpha mining run as a trajectory, then evolve via mutation and crossover. IC 0.0472 on CSI 300, with zero-shot transfer to S&amp;amp;P 500 still delivering 19.1% cumulative excess return.</description>
+    </item>
+    <item>
+      <title>AlphaAgent: Regularized Exploration to Fight Alpha Decay</title>
+      <link>https://coriva.eu.org/en/alphaagent-paper-review/</link>
+      <pubDate>Tue, 21 Apr 2026 16:14:16 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/alphaagent-paper-review/</guid>
+      <description>AlphaAgent paper review: a multi-agent framework with AST deduplication, hypothesis alignment, and complexity control to mine decay-resistant alpha factors on CSI 500 and S&amp;amp;P 500.</description>
+    </item>
+    <item>
+      <title>AlphaGPT: Mining Quantitative Factors with LLMs</title>
+      <link>https://coriva.eu.org/en/alphagpt-paper-review/</link>
+      <pubDate>Fri, 10 Apr 2026 00:18:47 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/alphagpt-paper-review/</guid>
+      <description>A review of the AlphaGPT paper: how LLMs participate in alpha factor mining, comparison with genetic programming, and the human-AI collaborative quant research paradigm.</description>
+    </item>
+  </channel>
+</rss>

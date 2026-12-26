@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Paper on Coriva</title>
+    <link>https://coriva.eu.org/tags/paper/</link>
+    <description>Recent content in Paper on Coriva</description>
+    <generator>Hugo</generator>
+    <language>zh</language>
+    <lastBuildDate>Sat, 26 Dec 2026 09:02:41 +0800</lastBuildDate>
+    <atom:link href="https://coriva.eu.org/tags/paper/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Consensus Trap 论文简读：机构都用同源大模型读新闻交易，市场会更有效还是更脆弱</title>
+      <link>https://coriva.eu.org/consensus-trap-paper-review/</link>
+      <pubDate>Sat, 26 Dec 2026 09:02:41 +0800</pubDate>
+      <guid>https://coriva.eu.org/consensus-trap-paper-review/</guid>
+      <description>The Consensus Trap（arXiv:2612.05866）以 GPT-4 发布为外生冲击、在 20 个数字资产上跑三重差分，发现急性新闻窗口下买卖价差收窄的同时，日内闪崩尾部风险飙升 48.30%，其中近半由跨资产算法拥挤传导。</description>
+    </item>
+    <item>
+      <title>FinCAD 论文简读：不用重训模型，怎么在解码期压掉大模型的历史记忆偏差</title>
+      <link>https://coriva.eu.org/fincad-paper-review/</link>
+      <pubDate>Fri, 25 Dec 2026 16:17:38 +0800</pubDate>
+      <guid>https://coriva.eu.org/fincad-paper-review/</guid>
+      <description>FinCAD（arXiv:2605.24564）针对大模型金融回测里的参数化前视偏差，用对抗提示唤出记忆再按标的与日期自适应扣减 logits，把样本内虚高收益压降最高 67.1%，同时将 11 个模型的样本内外夏普排序相关性从 0.779 提升到 0.846。</description>
+    </item>
+    <item>
+      <title>FactorMiner 论文简读</title>
+      <link>https://coriva.eu.org/factorminer-paper-review/</link>
+      <pubDate>Sun, 14 Jun 2026 00:14:39 +0800</pubDate>
+      <guid>https://coriva.eu.org/factorminer-paper-review/</guid>
+      <description>FactorMiner 论文简读：自进化 agent 用 skill 加 experience memory 挖掘公式化 alpha 因子，CSI500 上 top-40 IC 8.25%，ICIR 0.77，优于 AlphaAgent 与 GPLearn。</description>
+    </item>
+    <item>
+      <title>QuantaAlpha：把因子挖掘当成轨迹来进化</title>
+      <link>https://coriva.eu.org/quantaalpha-paper-review/</link>
+      <pubDate>Wed, 20 May 2026 12:46:42 +0800</pubDate>
+      <guid>https://coriva.eu.org/quantaalpha-paper-review/</guid>
+      <description>QuantaAlpha 论文解读：把 LLM 因子挖掘建模为 trajectory，用 mutation/crossover 自进化。CSI 300 IC 0.0472，零样本迁移 S&amp;amp;P 500 超额 19.1%。</description>
+    </item>
+    <item>
+      <title>AlphaAgent：用正则化探索对抗因子衰减</title>
+      <link>https://coriva.eu.org/alphaagent-paper-review/</link>
+      <pubDate>Tue, 21 Apr 2026 13:47:28 +0800</pubDate>
+      <guid>https://coriva.eu.org/alphaagent-paper-review/</guid>
+      <description>AlphaAgent 论文解读：多 Agent 框架结合 AST 去重、假设对齐、复杂度控制三重正则化，在 CSI 500 和 S&amp;amp;P 500 上挖掘抗衰减的 Alpha 因子。</description>
+    </item>
+    <item>
+      <title>AlphaGPT：用大模型挖掘量化因子</title>
+      <link>https://coriva.eu.org/alphagpt-paper-review/</link>
+      <pubDate>Fri, 10 Apr 2026 00:18:27 +0800</pubDate>
+      <guid>https://coriva.eu.org/alphagpt-paper-review/</guid>
+      <description>AlphaGPT 论文解读：大模型如何参与量化因子挖掘，对比遗传规划方法的优劣，以及人机协作的 Alpha 研究新范式。</description>
+    </item>
+  </channel>
+</rss>

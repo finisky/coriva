@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Risk Management on Coriva</title>
+    <link>https://coriva.eu.org/en/tags/risk-management/</link>
+    <description>Recent content in Risk Management on Coriva</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 17 Dec 2026 09:35:00 +0800</lastBuildDate>
+    <atom:link href="https://coriva.eu.org/en/tags/risk-management/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Drawdown Recovery &amp; Sharpe Ratio Calculator: Sortino, Calmar &amp; Underwater Chart</title>
+      <link>https://coriva.eu.org/en/drawdown-sharpe-calculator/</link>
+      <pubDate>Thu, 17 Dec 2026 09:35:00 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/drawdown-sharpe-calculator/</guid>
+      <description>Free online drawdown recovery and Sharpe ratio calculator: see the gain and years needed to recover from any loss, or paste daily, weekly, or monthly returns to compute Sharpe, Sortino, Calmar, max drawdown, and plot equity and underwater curves.</description>
+    </item>
+    <item>
+      <title>Kelly Criterion Calculator: Optimal Position Size, Half Kelly &amp; Growth Curve</title>
+      <link>https://coriva.eu.org/en/kelly-criterion-calculator/</link>
+      <pubDate>Thu, 17 Dec 2026 09:25:00 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/kelly-criterion-calculator/</guid>
+      <description>Free online Kelly Criterion and position size calculator: supports both win-rate/payoff mode and continuous portfolio return mode, computes Full and Fractional Kelly sizes, plots the compound growth curve, and runs Monte Carlo equity simulations.</description>
+    </item>
+    <item>
+      <title>Kelly Criterion and Position Sizing: From Formula to Quant Practice</title>
+      <link>https://coriva.eu.org/en/kelly-criterion-position-sizing/</link>
+      <pubDate>Wed, 15 Apr 2026 18:07:35 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/kelly-criterion-position-sizing/</guid>
+      <description>Kelly Criterion math, continuous-case derivation, connection to Sharpe ratio, fractional Kelly in practice, multi-asset extension, and Python position sizing simulations.</description>
+    </item>
+  </channel>
+</rss>
