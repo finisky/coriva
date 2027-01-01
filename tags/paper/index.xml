@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Paper on Coriva</title>
+    <link>https://coriva.eu.org/tags/paper/</link>
+    <description>Recent content in Paper on Coriva</description>
+    <generator>Hugo</generator>
+    <language>zh</language>
+    <lastBuildDate>Fri, 01 Jan 2027 09:04:31 +0800</lastBuildDate>
+    <atom:link href="https://coriva.eu.org/tags/paper/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dutch Books for Language Models 论文简读：不用等结果揭晓，怎么用套利检验大模型概率</title>
+      <link>https://coriva.eu.org/dutch-books-llm-paper-review/</link>
+      <pubDate>Fri, 01 Jan 2027 09:04:31 +0800</pubDate>
+      <guid>https://coriva.eu.org/dutch-books-llm-paper-review/</guid>
+      <description>Dutch Books for Language Models（arXiv:2609.02797）借 de Finetti 定理把概率一致性写成线性规划套利利润，实测 15 个大模型在美股收益预测上套利空间相差近 100 倍，且一句无关闲聊就能把矛盾度放大一个数量级。</description>
+    </item>
+    <item>
+      <title>Prediction Arena 论文简读：把前沿大模型放进真金白银预测市场后会发生什么</title>
+      <link>https://coriva.eu.org/prediction-arena-paper-review/</link>
+      <pubDate>Tue, 29 Dec 2026 09:02:13 +0800</pubDate>
+      <guid>https://coriva.eu.org/prediction-arena-paper-review/</guid>
+      <description>Prediction Arena（arXiv:2604.07355）给 6 个前沿大模型各配 1 万美元在 Kalshi 和 Polymarket 跑 57 天实盘：Kalshi 全员亏损 -16.0% 到 -30.8%，Polymarket 平均仅亏 -1.1%，且信息检索量与收益无关。</description>
+    </item>
+    <item>
+      <title>ForecastBench 论文简读：用尚未揭晓的未来事件考大模型</title>
+      <link>https://coriva.eu.org/forecastbench-paper-review/</link>
+      <pubDate>Mon, 28 Dec 2026 09:03:29 +0800</pubDate>
+      <guid>https://coriva.eu.org/forecastbench-paper-review/</guid>
+      <description>ForecastBench（arXiv:2409.19839，ICLR 2025）用持续更新的未来事件彻底堵死数据泄漏，实测 17 个大模型在 200 题人类子集上最好 Brier 分数为 0.114，与普通公众持平，显著落后于超级预测者的 0.092。</description>
+    </item>
+    <item>
+      <title>Martingale Score 论文简读：用鞅性质测大模型推理时的「越想越偏执」</title>
+      <link>https://coriva.eu.org/martingale-score-paper-review/</link>
+      <pubDate>Sun, 27 Dec 2026 09:04:17 +0800</pubDate>
+      <guid>https://coriva.eu.org/martingale-score-paper-review/</guid>
+      <description>Martingale Score（arXiv:2512.02914）用贝叶斯更新的鞅性质定义无监督指标，发现在 54 组 CoT 实验里有 51 组存在信念固化，且在预测任务上 Martingale Score 只需升到 0.04，Brier 分数就会退化到不如随机乱猜。</description>
+    </item>
+    <item>
+      <title>The Consensus Trap 论文简读：机构都用同源大模型读新闻交易，市场会更有效还是更脆弱</title>
+      <link>https://coriva.eu.org/consensus-trap-paper-review/</link>
+      <pubDate>Sat, 26 Dec 2026 09:02:41 +0800</pubDate>
+      <guid>https://coriva.eu.org/consensus-trap-paper-review/</guid>
+      <description>The Consensus Trap（arXiv:2612.05866）以 GPT-4 发布为外生冲击、在 20 个数字资产上跑三重差分，发现急性新闻窗口下买卖价差收窄的同时，日内闪崩尾部风险飙升 48.30%，其中近半由跨资产算法拥挤传导。</description>
+    </item>
+    <item>
+      <title>FinCAD 论文简读：不用重训模型，怎么在解码期压掉大模型的历史记忆偏差</title>
+      <link>https://coriva.eu.org/fincad-paper-review/</link>
+      <pubDate>Fri, 25 Dec 2026 16:17:38 +0800</pubDate>
+      <guid>https://coriva.eu.org/fincad-paper-review/</guid>
+      <description>FinCAD（arXiv:2605.24564）针对大模型金融回测里的参数化前视偏差，用对抗提示唤出记忆再按标的与日期自适应扣减 logits，把样本内虚高收益压降最高 67.1%，同时将 11 个模型的样本内外夏普排序相关性从 0.779 提升到 0.846。</description>
+    </item>
+    <item>
+      <title>FactorMiner 论文简读</title>
+      <link>https://coriva.eu.org/factorminer-paper-review/</link>
+      <pubDate>Sun, 14 Jun 2026 00:14:39 +0800</pubDate>
+      <guid>https://coriva.eu.org/factorminer-paper-review/</guid>
+      <description>FactorMiner 论文简读：自进化 agent 用 skill 加 experience memory 挖掘公式化 alpha 因子，CSI500 上 top-40 IC 8.25%，ICIR 0.77，优于 AlphaAgent 与 GPLearn。</description>
+    </item>
+    <item>
+      <title>QuantaAlpha：把因子挖掘当成轨迹来进化</title>
+      <link>https://coriva.eu.org/quantaalpha-paper-review/</link>
+      <pubDate>Wed, 20 May 2026 12:46:42 +0800</pubDate>
+      <guid>https://coriva.eu.org/quantaalpha-paper-review/</guid>
+      <description>QuantaAlpha 论文解读：把 LLM 因子挖掘建模为 trajectory，用 mutation/crossover 自进化。CSI 300 IC 0.0472，零样本迁移 S&amp;amp;P 500 超额 19.1%。</description>
+    </item>
+    <item>
+      <title>AlphaAgent：用正则化探索对抗因子衰减</title>
+      <link>https://coriva.eu.org/alphaagent-paper-review/</link>
+      <pubDate>Tue, 21 Apr 2026 13:47:28 +0800</pubDate>
+      <guid>https://coriva.eu.org/alphaagent-paper-review/</guid>
+      <description>AlphaAgent 论文解读：多 Agent 框架结合 AST 去重、假设对齐、复杂度控制三重正则化，在 CSI 500 和 S&amp;amp;P 500 上挖掘抗衰减的 Alpha 因子。</description>
+    </item>
+    <item>
+      <title>AlphaGPT：用大模型挖掘量化因子</title>
+      <link>https://coriva.eu.org/alphagpt-paper-review/</link>
+      <pubDate>Fri, 10 Apr 2026 00:18:27 +0800</pubDate>
+      <guid>https://coriva.eu.org/alphagpt-paper-review/</guid>
+      <description>AlphaGPT 论文解读：大模型如何参与量化因子挖掘，对比遗传规划方法的优劣，以及人机协作的 Alpha 研究新范式。</description>
+    </item>
+  </channel>
+</rss>

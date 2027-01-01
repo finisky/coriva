@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Paper on Coriva</title>
+    <link>https://coriva.eu.org/en/tags/paper/</link>
+    <description>Recent content in Paper on Coriva</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 01 Jan 2027 09:10:18 +0800</lastBuildDate>
+    <atom:link href="https://coriva.eu.org/en/tags/paper/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dutch Books for Language Models Paper Review: Auditing LLM Probabilities Without Waiting for Outcomes</title>
+      <link>https://coriva.eu.org/en/dutch-books-llm-paper-review/</link>
+      <pubDate>Fri, 01 Jan 2027 09:10:18 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/dutch-books-llm-paper-review/</guid>
+      <description>Paper review of Dutch Books for Language Models (arXiv:2609.02797): a label-free linear program measuring probabilistic incoherence across 15 LLMs on stock return events, where arbitrage profit varies 100x and irrelevant prompt details inflate incoherence by an order of magnitude.</description>
+    </item>
+    <item>
+      <title>Prediction Arena Paper Review: What Happens When Frontier LLMs Trade Real Money on Prediction Markets</title>
+      <link>https://coriva.eu.org/en/prediction-arena-paper-review/</link>
+      <pubDate>Tue, 29 Dec 2026 09:07:52 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/prediction-arena-paper-review/</guid>
+      <description>Paper review of Prediction Arena (arXiv:2604.07355): six frontier LLMs traded $10,000 of real capital on Kalshi and Polymarket for 57 days. Every model lost money on Kalshi (-16.0% to -30.8%), while concurrent Polymarket losses averaged -1.1%.</description>
+    </item>
+    <item>
+      <title>ForecastBench Paper Review: Testing LLMs on Events That Have Not Happened Yet</title>
+      <link>https://coriva.eu.org/en/forecastbench-paper-review/</link>
+      <pubDate>Mon, 28 Dec 2026 09:09:44 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/forecastbench-paper-review/</guid>
+      <description>Paper review of ForecastBench (arXiv:2409.19839, ICLR 2025): a dynamic, contamination-free forecasting benchmark where the best LLM (Brier 0.114) matches the public median but trails human superforecasters (0.092).</description>
+    </item>
+    <item>
+      <title>Martingale Score Paper Review: Measuring Belief Entrenchment in LLM Reasoning Without Labels</title>
+      <link>https://coriva.eu.org/en/martingale-score-paper-review/</link>
+      <pubDate>Sun, 27 Dec 2026 09:11:03 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/martingale-score-paper-review/</guid>
+      <description>Paper review of Martingale Score (arXiv:2512.02914): an unsupervised regression metric based on the Bayesian martingale property. Belief entrenchment appears in 51 of 54 CoT setups, and on forecasting tasks a score as small as 0.04 pushes Brier accuracy worse than random guessing.</description>
+    </item>
+    <item>
+      <title>The Consensus Trap Paper Review: When Trading Algorithms Share the Same Foundation Model</title>
+      <link>https://coriva.eu.org/en/consensus-trap-paper-review/</link>
+      <pubDate>Sat, 26 Dec 2026 09:08:19 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/consensus-trap-paper-review/</guid>
+      <description>Paper review of The Consensus Trap (arXiv:2612.05866): a triple-difference study of 20 crypto assets around GPT-4&amp;#39;s launch reports narrower spreads during news shocks alongside a 48.30% jump in intraday flash-crash tail risk, with an important caveat on the March 2023 identification window.</description>
+    </item>
+    <item>
+      <title>FinCAD Paper Review: Suppressing Parametric Look-Ahead Bias in LLM Backtests at Decoding Time</title>
+      <link>https://coriva.eu.org/en/fincad-paper-review/</link>
+      <pubDate>Fri, 25 Dec 2026 16:23:14 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/fincad-paper-review/</guid>
+      <description>Paper review of FinCAD (arXiv:2605.24564): an adaptive Context-Aware Decoding method that removes memorized historical stock outcomes without retraining, cutting inflated in-sample returns by up to 67.1% while raising IS/OOS leaderboard Spearman correlation from 0.779 to 0.846.</description>
+    </item>
+    <item>
+      <title>FactorMiner Paper Review</title>
+      <link>https://coriva.eu.org/en/factorminer-paper-review/</link>
+      <pubDate>Mon, 15 Jun 2026 11:06:39 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/factorminer-paper-review/</guid>
+      <description>Paper review of FactorMiner: a self-evolving agent that uses a skill plus experience memory to mine formulaic alpha factors. Top-40 IC of 8.25% on CSI500, ICIR 0.77, beating AlphaAgent and GPLearn.</description>
+    </item>
+    <item>
+      <title>QuantaAlpha: Evolving Alpha Mining as Trajectories</title>
+      <link>https://coriva.eu.org/en/quantaalpha-paper-review/</link>
+      <pubDate>Wed, 20 May 2026 12:48:20 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/quantaalpha-paper-review/</guid>
+      <description>QuantaAlpha paper review: treat each end-to-end LLM alpha mining run as a trajectory, then evolve via mutation and crossover. IC 0.0472 on CSI 300, with zero-shot transfer to S&amp;amp;P 500 still delivering 19.1% cumulative excess return.</description>
+    </item>
+    <item>
+      <title>AlphaAgent: Regularized Exploration to Fight Alpha Decay</title>
+      <link>https://coriva.eu.org/en/alphaagent-paper-review/</link>
+      <pubDate>Tue, 21 Apr 2026 16:14:16 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/alphaagent-paper-review/</guid>
+      <description>AlphaAgent paper review: a multi-agent framework with AST deduplication, hypothesis alignment, and complexity control to mine decay-resistant alpha factors on CSI 500 and S&amp;amp;P 500.</description>
+    </item>
+    <item>
+      <title>AlphaGPT: Mining Quantitative Factors with LLMs</title>
+      <link>https://coriva.eu.org/en/alphagpt-paper-review/</link>
+      <pubDate>Fri, 10 Apr 2026 00:18:47 +0800</pubDate>
+      <guid>https://coriva.eu.org/en/alphagpt-paper-review/</guid>
+      <description>A review of the AlphaGPT paper: how LLMs participate in alpha factor mining, comparison with genetic programming, and the human-AI collaborative quant research paradigm.</description>
+    </item>
+  </channel>
+</rss>
